@@ -7,6 +7,7 @@ Following the proposal for groundrules, we want to try and mimic the class inher
 
 ## Module Structure
 
+```
 spopt/
 
 base.py
@@ -15,6 +16,7 @@ spopt.region/
 spopt.allocate/
 spopt.route/
 
+```
 
 ## Terminology
 
