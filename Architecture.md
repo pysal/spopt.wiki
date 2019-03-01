@@ -1,4 +1,4 @@
-# Spopt Arcitecture
+# `spopt` Architecture
 
 Following the proposal for groundrules, we want to try and mimic the class inheritance structures found in scikit. These structures require some modifications to account for the unique properties of regionalization. This doc is a brainstorm of how those conventions will need to be modified, and will serve as a guide for constructing spopt classes
 
