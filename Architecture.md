@@ -12,9 +12,9 @@ spopt/
 
 base.py
 
-spopt.region/
-spopt.allocate/
-spopt.route/
+region/
+allocate/
+route/
 
 ```
 
