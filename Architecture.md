@@ -43,7 +43,7 @@ In scikit, the estimator classes hold model parameters, and are indifferent towa
 ### Mixins
 
 - `RegionalizeMixin` 
-- `Labeler Mixin` (applies to both allocation and regionalization)
+- `LabelerMixin` (applies to both allocation and regionalization)
 
 ### Methods
 
