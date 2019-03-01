@@ -23,7 +23,7 @@ route/
 scikit uses BaseEstimator and ClassMixins to for every structure in the library. We want to follow a similar convention, providing a BaseClass, and appropriate mixins for each class. 
 
 - Rather than `Estimator`, we think `Solver` is a more appropriate and descriptive verb.
-- rather than `fit()` the classes will define a `solve` method
+- rather than `fit()` the classes will define a `solve()` method
 
 
 ## Modifying scikit conventions
