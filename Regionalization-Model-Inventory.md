@@ -1,4 +1,4 @@
-# Model Inventory for Region
+> # Model Inventory for Region
 
 The goal of this document is to identify *potential* models for inclusion in the region subpackage.
 
@@ -15,7 +15,7 @@ The goal of this document is to identify *potential* models for inclusion in the
 
 ## From Region
 - R (models)
- * Rgeoda: SKATER, REDCAP, Max-p
+> * Rgeoda: SKATER, REDCAP, Max-p
  * sdpt3r: gpp (Graph Partitioning Problem)
  * [R Boost Graph Library](https://www.rdocumentation.org/packages/RBGL/versions/1.48.1)
 
