@@ -15,12 +15,11 @@ The goal of this document is to identify *potential* models for inclusion in the
 
 ## From Region
 - R (models)
-* Rgeoda:  
-* * SKATER, REDCAP, Max-p
-* sdpt3r: gpp (Graph Partitioning Problem)
-* [R Boost Graph Library](https://www.rdocumentation.org/packages/RBGL/versions/1.48.1)
+ * Rgeoda: SKATER, REDCAP, Max-p
+ * sdpt3r: gpp (Graph Partitioning Problem)
+ * [R Boost Graph Library](https://www.rdocumentation.org/packages/RBGL/versions/1.48.1)
 
 - R (applications)
-* [Phyloregion](https://www.biorxiv.org/content/10.1101/2020.02.12.945691v1.full)
+ * [Phyloregion](https://www.biorxiv.org/content/10.1101/2020.02.12.945691v1.full)
 
 ## Other
