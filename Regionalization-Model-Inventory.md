@@ -16,7 +16,7 @@ The goal of this document is to identify *potential* models for inclusion in the
 ## From Region
 - R (models)
 * * Rgeoda: SKATER, REDCAP, Max-p
-* * * sdpt3r: gpp (Graph Partitioning Problem)
+     * sdpt3r: gpp (Graph Partitioning Problem)
 1. [R Boost Graph Library](https://www.rdocumentation.org/packages/RBGL/versions/1.48.1)
 
 - R (applications)
