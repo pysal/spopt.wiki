@@ -14,5 +14,7 @@ The goal of this document is to identify *potential* models for inclusion in the
 - [maxp](https://github.com/spatialucr/geosnap/blob/master/geosnap/analyze/cluster.py#L443)
 
 ## From Region
+## R
+- [Rgeoda]
 
 ## Other
