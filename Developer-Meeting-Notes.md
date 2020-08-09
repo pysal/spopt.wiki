@@ -1,2 +1,2 @@
 # 2020-08-14
-[Notes]()
+[Notes](https://hackmd.io/lEQiaEDgSvCjtqUutk8hew)
